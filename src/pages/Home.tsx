@@ -59,6 +59,24 @@ const Home: React.FC = () => {
                 💡 설치 후 개발자 도구(F12)에서 TanStack Query 탭을 확인하세요!
               </small>
             </div>
+            
+            <div className="setup-instructions">
+              <h4>🔧 설정 방법</h4>
+              <p>이 프로젝트는 이미 DevTools 설정이 완료되어 있습니다!</p>
+              <div className="code-block">
+                <pre>
+{`// 이미 src/index.tsx에 설정됨
+declare global {
+  interface Window {
+    __TANSTACK_QUERY_CLIENT__: QueryClient;
+  }
+}
+
+window.__TANSTACK_QUERY_CLIENT__ = queryClient;`}
+                </pre>
+              </div>
+              <p><strong>사용법:</strong> 확장프로그램 설치 → F12 개발자 도구 → TanStack Query 탭</p>
+            </div>
           </div>
         </div>
       </div>

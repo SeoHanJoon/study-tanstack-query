@@ -16,6 +16,16 @@ const queryClient = new QueryClient({
   },
 });
 
+// Chrome DevTools 확장프로그램을 위한 전역 설정
+declare global {
+  interface Window {
+    __TANSTACK_QUERY_CLIENT__: import("@tanstack/query-core").QueryClient;
+  }
+}
+
+// 쿼리 클라이언트를 전역으로 노출 (DevTools용)
+window.__TANSTACK_QUERY_CLIENT__ = queryClient;
+
 const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
 );

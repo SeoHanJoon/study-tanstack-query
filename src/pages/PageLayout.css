@@ -499,6 +499,48 @@
   line-height: 1.4;
 }
 
+/* 설정 안내 섹션 스타일 */
+.setup-instructions {
+  margin-top: 25px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: left;
+}
+
+.setup-instructions h4 {
+  color: #61dafb;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.setup-instructions p {
+  margin-bottom: 15px;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+.code-block {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  padding: 15px;
+  margin: 15px 0;
+  overflow-x: auto;
+  text-align: left;
+}
+
+.code-block pre {
+  color: #61dafb;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 0;
+  text-align: left;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
 /* 반응형 디자인 */
 @media (max-width: 768px) {
   .page-layout {
