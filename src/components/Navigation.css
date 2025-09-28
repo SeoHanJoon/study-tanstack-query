@@ -1,0 +1,96 @@
+.navigation {
+  background: #282c34;
+  color: white;
+  padding: 20px;
+  min-height: 100vh;
+  width: 300px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  overflow-y: auto;
+}
+
+.nav-header h2 {
+  margin: 0 0 20px 0;
+  color: #61dafb;
+  font-size: 1.5rem;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-item {
+  margin-bottom: 8px;
+}
+
+.nav-link {
+  display: block;
+  padding: 12px 16px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.nav-link:hover {
+  background: rgba(97, 218, 251, 0.1);
+  border-color: rgba(97, 218, 251, 0.3);
+}
+
+.nav-link.active {
+  background: #61dafb;
+  color: #282c34;
+  font-weight: bold;
+}
+
+.nav-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.nav-description {
+  display: block;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.nav-link.active .nav-description {
+  opacity: 0.7;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .navigation {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    width: 300px;
+    transition: left 0.3s ease;
+    z-index: 1000;
+  }
+  
+  .navigation.open {
+    left: 0;
+  }
+  
+  .nav-header h2 {
+    font-size: 1.2rem;
+  }
+  
+  .nav-link {
+    padding: 10px 12px;
+  }
+  
+  .nav-label {
+    font-size: 0.9rem;
+  }
+  
+  .nav-description {
+    font-size: 0.8rem;
+  }
+}
