@@ -17,6 +17,11 @@ const Home: React.FC = () => {
           </div>
           
           <div className="feature-card">
+            <h3>🔑 QueryKey 마스터</h3>
+            <p>TanStack Query의 핵심인 queryKey의 다양한 패턴과 조합 방식을 마스터합니다.</p>
+          </div>
+          
+          <div className="feature-card">
             <h3>🔄 뮤테이션</h3>
             <p>useMutation 훅으로 서버에 데이터를 생성, 수정, 삭제하는 방법을 학습합니다.</p>
           </div>
